@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Editkro.in Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Editkro.in Portfolio</h1>
+      <p>Social Media Marketing & Video Editing Agency</p>
+    </header>
+
+    <!-- Categories -->
+    <div class="categories">
+      <button class="active" data-category="All">All</button>
+      <button data-category="Short Form Videos">Short Form Videos</button>
+      <button data-category="Long Form Videos">Long Form Videos</button>
+      <button data-category="Gaming Videos">Gaming Videos</button>
+      <button data-category="Football Edits">Football Edits</button>
+      <button data-category="E-commerce Ads">E-commerce Ads</button>
+      <button data-category="Documentary Style">Documentary Style</button>
+      <button data-category="Color Grading">Color Grading</button>
+      <button data-category="Anime Videos">Anime Videos</button>
+      <button data-category="Ads">Ads</button>
+    </div>
+
+    <!-- Video Grid -->
+    <div class="grid" id="videoGrid">
+      <div
+        class="card"
+        data-category="Short Form Videos"
+        data-video="sample1.mp4"
+      >
+        <img
+          src="https://images.unsplash.com/photo-1656230776395-0df4d8db02ee?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cmVlbCUyMHN0eWxlJTIwZWRpdHxlbnwwfHwwfHx8MA%3D%3D"
+          alt="Short Form Video"
+        />
+        <div class="info">
+          <h3>Reel Style Edit</h3>
+          <p>Short Form Videos</p>
+        </div>
+      </div>
+
+      <div class="card" data-category="Gaming Videos" data-video="sample2.mp4">
+        <img
+          src="https://images.unsplash.com/photo-1599706648266-4144ecb5eda3?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8ZSUyMHNwb3J0cyUyMG1vbnRhZ2V8ZW58MHx8MHx8fDA%3D"
+          alt="Esports Montage Thumbnail"
+        />
+        <div class="info">
+          <h3>Esports Montage</h3>
+          <p>Gaming Videos</p>
+        </div>
+      </div>
+
+      <div class="card" data-category="Football Edits" data-video="sample3.mp4">
+        <img src="https://images.unsplash.com/photo-1625722797525-26665c0739db?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fG1lc3NpJTIwZ29hbCUyMGVkaXR8ZW58MHx8MHx8fDA%3D" alt="" />
+        <div class="info">
+          <h3>Messi Goal Edit</h3>
+          <p>Football Edits</p>
+        </div>
+      </div>
+
+      <div class="card" data-category="E-commerce Ads" data-video="sample4.mp4">
+        <img src="https://media.istockphoto.com/id/1546442230/photo/front-view-skin-care-products-on-wooden-decorative-piece.webp?a=1&b=1&s=612x612&w=0&k=20&c=Ql3p5GHtPm33_C5mDIz4P0BJ3ya2I9Rj8w6rcZw9Av0=" alt="" />
+        <div class="info">
+          <h3>Skincare Ad</h3>
+          <p>E-commerce Ads</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal" id="videoModal">
+      <span class="close-btn" id="closeModal">&times;</span>
+      <div class="modal-content">
+        <video id="modalVideo" controls></video>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
